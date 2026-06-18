@@ -1,0 +1,4 @@
+version: 2.0.0
+tag: v2.0.0
+source: cloudposse/terraform-aws-route53-resolver-dns-firewall
+registry: https://registry.terraform.io/modules/cloudposse/route53-resolver-dns-firewall/aws/2.0.0
